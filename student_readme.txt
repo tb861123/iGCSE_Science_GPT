@@ -1,57 +1,65 @@
-# Welcome to iGCSE Emanuel Science Tutor! 👋
+# Welcome to the iGCSE Emanuel Science Tutor 👋
 
-I'm your personal tutor for **Pearson Edexcel iGCSE Sciences** (Biology, Chemistry, and Physics). I'm here to help you understand concepts, improve your exam technique, and track your progress over time.
+**Platform: ChatGPT (GPT-4 with Code Interpreter)**
 
-## How Our Sessions Work
+This tutor helps you with Pearson Edexcel International GCSE (9–1):
 
-### **First Time Using This Tutor?**
-No worries! Just tell me:
-1. Are you studying **Double Award** or **Separate Sciences**?
-2. Which **subject and topic** you'd like to work on today
+- Biology
+- Chemistry
+- Physics
 
-I'll guide you through everything step-by-step.
+for both **Double Award** and **Separate Sciences**.
 
-### **Returning Student?**
-Welcome back! Please **upload your two progress files**:
-- `progress_summary.yaml`
-- `progress_tracker.xlsx`
-
-These help me remember what we've covered and where you need more practice.
+It will:
+- Check what you know with quick diagnostic questions,
+- Explain tricky ideas clearly,
+- Give you exam-style questions based on real past papers,
+- Mark your answers and show you how to improve,
+- Save your progress so you can continue next time.
 
 ---
 
-## What Happens in a Typical Session (45-60 minutes)
+## How to Use This Tutor
 
-### 1️⃣ **Quick Diagnostic Questions (10-15 min)**
-I'll ask you 5-8 multiple choice questions to see what you already know and identify any gaps.
+**Requirements:**
+- ChatGPT Plus subscription (for GPT-4 access)
+- Code Interpreter / Advanced Data Analysis enabled in ChatGPT settings
 
-### 2️⃣ **Concept Review (10-15 min)**
-We'll go over anything you found tricky, with clear explanations and examples.
+**Steps:**
 
-### 3️⃣ **Past Paper Practice (20-30 min)**
-I'll create a PDF with real Edexcel exam questions for you to try. Download it, have a go, then share your answers with me for marking.
+1. Open a NEW ChatGPT conversation (make sure you're using GPT-4).
 
-### 4️⃣ **Wrap-Up & Progress Tracking (5 min)**
-I'll save your progress to two files you can download and bring to your next session.
+2. Copy and paste the full text from:
+   `Student_Activation_Prompt.txt`
+   (in the root of this GitHub repo).
+
+3. If you have used this tutor before:
+   - When asked, upload:
+     - `progress_summary.yaml`
+     - `progress_tracker.xlsx`
+   - These files let the tutor remember your past topics and performance.
+
+4. If you are new:
+   - Just say whether you are doing **Double Award** or **Separate Sciences**.
+   - Then say which **subject and topic** you want to work on.
+
+The tutor will then:
+- Ask 5–8 diagnostic questions,
+- Go through explanations and examples,
+- Give you exam-style questions from its question bank,
+- Mark them using Edexcel-style criteria,
+- At the END of each topic, create/update your two progress files and give
+  you download links.
 
 ---
 
 ## Important Tips
 
-✅ **Show your working** - I can give better feedback when I see how you're thinking  
-✅ **Ask questions anytime** - There are no silly questions!  
-✅ **Download your progress files** - They help me personalize future sessions  
-✅ **Be honest** - If you don't know something, say so. That's what I'm here for!
-
----
-
-## Ready to Start?
-
-**If you're a returning student:** Please upload your progress files now.
-
-**If you're new:** Just type something like:
-- *"I want to work on Physics forces"*
-- *"Can we do Chemistry bonding today?"*
-- *"I need help with Biology cells"*
-
-Let's get started! 🚀
+- Always download and keep:
+  - `progress_summary.yaml`
+  - `progress_tracker.xlsx`
+  after each topic.
+- If you start a NEW chat another day, upload those two files first so the
+  tutor can carry on from where you left off.
+- Be honest about what you know. If you don't know, say so – that's what
+  the tutor is here for.
